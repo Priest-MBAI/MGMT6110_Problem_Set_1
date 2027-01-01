@@ -1,5 +1,5 @@
 # assessment.md — TICK
-**Student:** Alan Asman Adanan · **Course:** MGMT 6110 · **Problem Set 2**
+**Student:** AI Priest · **Course:** MGMT 6110 · **Problem Set 2**
 **Live product:** https://mgmt-6110-problem-set-1.vercel.app/
 **Health endpoint:** https://mgmt-6110-problem-set-1.vercel.app/api/health
 **Repository:** https://github.com/Priest-MBAI/MGMT6110_Problem_Set_1
